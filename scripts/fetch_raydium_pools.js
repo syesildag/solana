@@ -89,6 +89,9 @@ const PINNED_POOLS = [
   // NB three OTHER "SpaceX" mints exist on Solana, two reporting $1.2B/$452M liquidity on
   // ~$150k volume (fake TVL) — this is the volume-ranked, Jupiter-verified one.
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza", // SPCX/USDC   — liq $539k,  vol $318k
+  // Anthropic pre-IPO via Backpack Securities, vetted + added watch-only 2026-12-23
+  // (30 d vet passed during a +76% rally — min_metric 100000 until re-tuned on more history).
+  "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1", // ANT/USDC    — reserve $3.47M, vol $22.8M (GT)
 ];
 
 const OUTPUT = process.argv.includes("--output")

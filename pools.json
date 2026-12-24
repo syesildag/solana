@@ -672,6 +672,21 @@
     }
   },
   {
+    "id": "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1",
+    "dex": "raydium_clmm",
+    "token_a": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+    "token_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "vault_a": "G1KUhC7PZLJuL2pfiNz4zeTmrqDoPRVJcdNyjdYK6RQD",
+    "vault_b": "3SfBgdeUxLcr4FSXxbtRFCBJMrBAtE7cvAFVLwPHmwB8",
+    "fee_bps": 25,
+    "state_account": "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1",
+    "extra": {
+      "clmm_amm_config": "E64NGkDLLCdQ2yFNPcavaKptrEgmiQaNykUuLC1Qgwyp",
+      "clmm_observation": "rDhcjLyek39uV7n3wtcMN3uREdXE9sViwYLw5VELFG6",
+      "clmm_tick_spacing": 60
+    }
+  },
+  {
     "id": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
     "dex": "orca_whirlpool",
     "token_a": "So11111111111111111111111111111111111111112",
